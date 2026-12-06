@@ -4,6 +4,19 @@ Task 2 (Calculator) of the **CodeAlpha Frontend Development Internship**.
 
 A calculator that works with both mouse and keyboard. The maths is done by a small parser written for this project, so `eval` is never used.
 
+**Live demo:** https://farazjadoon100-maker.github.io/CodeAlpha_Calculator/
+
+## Objectives
+
+The task set by CodeAlpha:
+
+- Build a functional calculator using HTML, CSS and JavaScript
+- Support addition, subtraction, multiplication and division
+- Create a clean interface with buttons and a display screen
+- Implement input handling and screen clearing
+- Display calculation results correctly
+- Bonus: add keyboard support and extra styling
+
 ## Screenshots
 
 | Typing a calculation | Result | Mobile |
@@ -27,28 +40,35 @@ A calculator that works with both mouse and keyboard. The maths is done by a sma
 - HTML5
 - CSS3 (Flexbox, Grid, media queries, transitions)
 - JavaScript (ES6, no libraries or frameworks)
+- [serve](https://www.npmjs.com/package/serve) as a local development server only
 
 ## Installation and setup
 
-There is nothing to install and no build step.
+You need [Node.js](https://nodejs.org/) (version 18 or newer) and [Git](https://git-scm.com/).
 
-1. Clone the repository:
+1. Clone the repository and open it in Visual Studio Code:
 
    ```bash
    git clone https://github.com/farazjadoon100-maker/CodeAlpha_Calculator.git
+   cd CodeAlpha_Calculator
+   code .
    ```
 
-2. Open the folder:
+2. Open the VS Code terminal (`` Ctrl + ` ``) and install the local web server:
 
    ```bash
-   cd CodeAlpha_Calculator
+   npm install
    ```
 
-## How to run
+## How to run locally
 
-Open `index.html` in any modern browser (double-click it, or right-click and choose "Open with").
+```bash
+npm start
+```
 
-If you use VS Code, you can also right-click `index.html` and choose "Open with Live Server".
+Then open **http://localhost:3000** in your browser. Press `Ctrl + C` in the terminal to stop the server.
+
+The project is plain HTML, CSS and JavaScript, so it also works without the server: just open `index.html` in a browser.
 
 ## Keyboard shortcuts
 
@@ -64,6 +84,7 @@ If you use VS Code, you can also right-click `index.html` and choose "Open with 
 
 ```
 CodeAlpha_Calculator/
+├── package.json    Local server script (npm start)
 ├── index.html      Display and buttons
 ├── style.css       Styling and responsive rules
 ├── script.js       Parser, input rules, button and keyboard handling
